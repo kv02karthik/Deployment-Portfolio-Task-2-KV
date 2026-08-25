@@ -1,0 +1,22 @@
+# .NET build and deployment output
+**/bin/
+**/obj/
+**/publish/
+
+# IDE and operating-system files
+.vscode/
+.vs/
+.idea/
+.DS_Store
+
+# Reports, evidence, and assignment documents
+evidence/
+*.pdf
+*.doc
+*.docx
+
+# Local secrets and environment files
+.env
+.env.*
+secrets.json
+appsettings.*.local.json

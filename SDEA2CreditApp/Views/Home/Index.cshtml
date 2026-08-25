@@ -1,0 +1,47 @@
+﻿@model AdditionViewModel
+@{
+    ViewData["Title"] = "Addition App";
+}
+
+<section class="addition-card">
+    <h1>Addition App</h1>
+    <p class="intro">Enter two numbers.</p>
+
+    <form asp-action="Index" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="number-row">
+            <div class="number-field">
+                <label asp-for="X">First number</label>
+                <input asp-for="X" class="form-control" />
+                <span asp-validation-for="X" class="text-danger"></span>
+            </div>
+
+            <span class="operator">+</span>
+
+            <div class="number-field">
+                <label asp-for="Y">Second number</label>
+                <input asp-for="Y" class="form-control" />
+                <span asp-validation-for="Y" class="text-danger"></span>
+            </div>
+        </div>
+
+        <button type="submit" class="add-button">Add</button>
+    </form>
+
+    @if (Model.HasAnswer)
+    {
+        <div class="answer-box">
+            <strong>@Model.X + @Model.Y = @Model.Answer</strong>
+        </div>
+    }
+
+    @if (!string.IsNullOrWhiteSpace(ViewBag.AppMessage))
+    {
+        <p class="app-message">@ViewBag.AppMessage</p>
+    }
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

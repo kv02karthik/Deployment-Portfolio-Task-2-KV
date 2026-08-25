@@ -1,0 +1,107 @@
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  color: #222;
+  background: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 1rem;
+}
+
+.addition-card {
+  width: min(420px, 100%);
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.8rem;
+}
+
+.intro {
+  margin: 0 0 1.5rem;
+  color: #666;
+}
+
+.number-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.75rem;
+  align-items: end;
+}
+
+.number-field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.form-control,
+.form-control:focus {
+  min-height: 2.8rem;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.operator {
+  padding-bottom: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.add-button {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.7rem;
+  border: 0;
+  border-radius: 4px;
+  color: white;
+  background: #2563eb;
+}
+
+.answer-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  background: #eef4ff;
+  text-align: center;
+}
+
+.answer-box strong {
+  font-size: 1.35rem;
+}
+
+.app-message {
+  margin: 1rem 0 0;
+  color: #777;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.text-danger {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 480px) {
+  .number-row {
+    grid-template-columns: 1fr;
+  }
+
+  .operator {
+    padding: 0;
+    text-align: center;
+  }
+}
